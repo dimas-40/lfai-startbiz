@@ -123,12 +123,12 @@ var FORM_ENDPOINT = "";
       document.getElementById("wizokh").textContent = "마지막 단계입니다.";
       document.getElementById("wizokp").textContent = "아래 내용을 메일로 보내 주시면 접수가 끝납니다. 진단 상담을 준비해 회신드립니다.";
       document.getElementById("wizsum").textContent = body;
-      document.getElementById("wizmailto").href = "mailto:contact@carusworks.com?subject=" + encodeURIComponent("LFAI 도입 상담") + "&body=" + encodeURIComponent(body);
+      document.getElementById("wizmailto").href = "mailto:dimas@dtslib.com?subject=" + encodeURIComponent("LFAI 도입 상담") + "&body=" + encodeURIComponent(body);
       document.getElementById("wizmailbox").hidden = false;
       var cp = document.getElementById("wizcopy");
       cp.onclick = function(){
         var ok = function(){ cp.textContent = "복사했습니다"; };
-        if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText("받는 곳: contact@carusworks.com\n제목: LFAI 도입 상담\n\n" + body).then(ok, function(){ cp.textContent = "직접 선택해 복사해 주세요"; }); }
+        if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText("받는 곳: dimas@dtslib.com\n제목: LFAI 도입 상담\n\n" + body).then(ok, function(){ cp.textContent = "직접 선택해 복사해 주세요"; }); }
         else cp.textContent = "직접 선택해 복사해 주세요";
       };
       done();
@@ -142,7 +142,7 @@ var FORM_ENDPOINT = "";
       next.disabled = true; next.textContent = "보내는 중…";
       fetch(FORM_ENDPOINT, {method:"POST", headers:{"Accept":"application/json","Content-Type":"application/json"}, body:JSON.stringify(d)})
         .then(function(r){ if(!r.ok) throw new Error(r.status); done(); })
-        .catch(function(){ next.disabled = false; next.textContent = "상담 신청"; err.textContent = "전송하지 못했습니다. 잠시 후 다시 시도하거나 contact@carusworks.com 으로 보내 주세요."; });
+        .catch(function(){ next.disabled = false; next.textContent = "상담 신청"; err.textContent = "전송하지 못했습니다. 잠시 후 다시 시도하거나 dimas@dtslib.com 으로 보내 주세요."; });
     });
     draw();
   }
