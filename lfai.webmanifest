@@ -1,1 +1,32 @@
-{"name":"LFAI 법인설립","short_name":"LFAI 법인설립","start_url":"./","display":"standalone","background_color":"#0d2a21","theme_color":"#0d2a21","icons":[{"src":"lfai-icons/icon-192.png","sizes":"192x192","type":"image/png"},{"src":"lfai-icons/icon-512.png","sizes":"512x512","type":"image/png"},{"src":"lfai-icons/icon-maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}]}
+{
+  "id": "./",
+  "name": "LFAI Startbiz 법인 설립 길안내",
+  "short_name": "LFAI 법인설립",
+  "description": "가상의 출판사에서 상호 선택과 서류 대조, 본인 확인을 연습합니다.",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "browser",
+  "background_color": "#041714",
+  "theme_color": "#041714",
+  "icons": [
+    {
+      "src": "lfai-icons/icon-192.png?v=lfai29",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "lfai-icons/icon-512.png?v=lfai29",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "lfai-icons/icon-maskable-512.png?v=lfai29",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

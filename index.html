@@ -1,167 +1,149 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ko">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" href="lfai-icons/favicon.ico?v=1" sizes="any">
-<link rel="icon" type="image/png" sizes="32x32" href="lfai-icons/favicon-32.png?v=1">
-<link rel="apple-touch-icon" sizes="180x180" href="lfai-icons/apple-touch-icon.png?v=1">
-<link rel="manifest" href="lfai.webmanifest?v=1">
-<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="LFAI 법인설립">
-<title>LFAI 법인설립 — 배워서 내 손으로, 온라인 법인설립 셀프 안내 (준비 중)</title>
-<meta name="description" content="온라인 법인설립(startbiz)을 내가 직접 하도록 배우는 셀프 안내. 서식은 내 AI, 전산은 음성 길안내, 누르기·납입·서명·제출은 본인(대행 아님). 내 정보는 내 폰에만. (준비 중 draft)">
-<meta name="theme-color" content="#0d2a21">
-<meta name="robots" content="index,follow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#041714">
+<title>LFAI Startbiz — 법인 설립 길안내</title>
+<meta name="description" content="작은 출판사를 세우며 법인 설립을 연습해 보세요. 상호를 고르고, 두 서류를 대조하고, 직접 확인할 단계를 배웁니다.">
 <link rel="canonical" href="https://dimas-40.github.io/lfai-startbiz/">
-<meta property="og:type" content="website"><meta property="og:site_name" content="LFAI 법인설립">
-<meta property="og:title" content="LFAI 법인설립 — 셀프 온라인 법인설립 전산 내비게이터"><meta property="og:description" content="서식은 내 AI가, 전산 입력은 도구가, 제출은 본인. (준비 중)"><meta property="og:url" content="https://dimas-40.github.io/lfai-startbiz/">
+<meta property="og:title" content="LFAI Startbiz · 내 회사의 첫 설계도">
+<meta property="og:description" content="법인 설립을 앞둔 창업자를 위한 세 가지 연습. 디지털 배우와 함께 여울출판의 사옥을 둘러보세요.">
+<meta property="og:type" content="website">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:image" content="https://dimas-40.github.io/lfai-as/assets/brand/og-lfai-as.jpg"><meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&display=swap">
-<link rel="stylesheet" href="assets/cw.css?v=1">
-<link rel="stylesheet" href="assets/p.css?v=1">
-<link rel="stylesheet" href="lfai-icons/lfai-head.css?v=1">
-<style>
-.stage{display:flex;flex-direction:column;align-items:center;gap:14px}
-.phone{position:relative;width:292px;max-width:80vw;aspect-ratio:9/19.3;border-radius:46px;background:#070b09;padding:10px;box-shadow:0 34px 80px -24px #000c,0 0 0 2px #22332b inset,0 0 0 7px #0c1512}
-.phone .ph-ph{width:100%;height:100%;border-radius:37px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;background:linear-gradient(160deg,#0d1f18,#09130e);color:#9fb8ac;text-align:center;padding:24px;font-size:13.5px;line-height:1.6}
-.phone .ph-ph b{color:#2fbf7f;font-size:15px}
-.phone .glow{position:absolute;inset:-30px;border-radius:60px;background:radial-gradient(60% 40% at 50% 0,#2fbf7f33,transparent 70%);z-index:-1;pointer-events:none}
-.stagecap{display:flex;align-items:center;gap:8px;font-size:12.5px;color:#7f988c}
-.stagecap .lv{display:inline-flex;align-items:center;gap:6px;color:#f0a33c;font-weight:700}
-.draftbar{background:#3a2a0c;color:#ffcf87;text-align:center;padding:9px 14px;font-size:13px;font-weight:600}
-.pfacts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:10px}
-.pfacts div{background:#0e1a15;border:1px solid #1d2d25;border-radius:12px;padding:12px 14px}
-.pfacts p{margin:0 0 4px;color:#7f988c;font-size:12px}.pfacts strong{color:#d7e5de;font-size:14px}
-@media(max-width:820px){.phone{width:268px}}
-</style>
+<meta property="og:site_name" content="LFAI Startbiz">
+<meta property="og:url" content="https://dimas-40.github.io/lfai-startbiz/">
+<meta property="og:image" content="https://dimas-40.github.io/lfai-startbiz/assets/startbiz/cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="manifest" href="manifest.json?v=lfai29">
+<link rel="icon" type="image/x-icon" href="favicon.ico?v=lfai29">
+<link rel="icon" type="image/svg+xml" sizes="any" href="favicon.svg?v=lfai29">
+<link rel="icon" type="image/png" sizes="16x16" href="lfai-icons/favicon-16.png?v=lfai29">
+<link rel="icon" type="image/png" sizes="32x32" href="lfai-icons/favicon-32.png?v=lfai29">
+<link rel="icon" type="image/png" sizes="48x48" href="lfai-icons/favicon-48.png?v=lfai29">
+<link rel="icon" type="image/png" sizes="96x96" href="lfai-icons/mark-96.png?v=lfai29">
+<link rel="icon" type="image/png" sizes="192x192" href="lfai-icons/icon-192.png?v=lfai29">
+<link rel="icon" type="image/png" sizes="512x512" href="lfai-icons/icon-512.png?v=lfai29">
+<link rel="apple-touch-icon" sizes="180x180" href="lfai-icons/apple-touch-icon.png?v=lfai29">
+<script type="importmap">{"imports":{"three":"./assets/startbiz/three/build/three.webgpu.js","three/webgpu":"./assets/startbiz/three/build/three.webgpu.js","three/tsl":"./assets/startbiz/three/build/three.tsl.js","three/addons/":"./assets/startbiz/three/examples/jsm/"}}</script>
+<link rel="preload" as="font" type="font/woff2" href="assets/startbiz/type.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="assets/startbiz/title.woff2" crossorigin>
+<link rel="stylesheet" href="assets/startbiz/guide.css">
+<link rel="stylesheet" href="assets/startbiz/house.css">
+<script type="module" src="assets/startbiz/site.js"></script>
+<script type="module" src="assets/startbiz/host.js"></script>
 </head>
-<body class="prod-reg">
+<body id="top">
 <a class="skip" href="#main">본문으로 건너뛰기</a>
-<div class="draftbar">⚠ 준비 중(draft) — 포털 사실 확인·공식 서식 대조 단계입니다. 아직 동작하는 모듈이 아닙니다.</div>
-<header class="top">
-  <div class="wrap">
-    <a class="logo lfai-brand" href="./" aria-label="LFAI 법인설립 홈"><img class="lfai-mark" src="lfai-icons/mark-192.png?v=1" alt="" width="60" height="60"><span class="lfai-word">LFAI</span><span class="ptag">법인설립</span></a>
-    <span class="brandline" lang="en">Life First, AI Second</span>
-    <button class="burger" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
-    <nav class="nav" id="nav" aria-label="주 메뉴">
-      <a href="#how">작동 방식</a><a href="#portal">포털</a><a href="https://dimas-40.github.io/lfai-as/store.html">카탈로그</a>
-      <a class="cta" href="https://dimas-40.github.io/lfai-as/">모듈 스토어</a>
-    </nav>
-    <button class="lfai-a2hs" type="button" aria-label="앱 설치 — 홈 화면에 추가"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10 19h4"/><g class="ar"><path d="M12 6.5v7"/><path d="M9 11l3 3 3-3"/></g></svg><span>앱 설치</span></button>
-  </div>
-</header>
+<header><div class="wrap">
+<a class="logo" href="./" aria-label="LFAI 법인 설립 처음으로"><span id="emblem"><img src="favicon.svg?v=lfai29" alt=""></span><strong>LFAI</strong><span>Startbiz</span></a>
+<nav aria-label="주요 메뉴"><a href="#practice">설립 연습</a><a href="#how">작동 방식</a><a href="#portal">공식 포털</a></nav>
+<button class="add" id="shortcut" aria-label="홈 화면에 바로가기 추가 방법" aria-haspopup="dialog"><svg viewBox="0 0 24 24"><path d="M7 4q0-1 1-1h8q1 0 1 1v17l-5-4-5 4zM12 6v6M9 9h6"/></svg><span>바로가기 추가</span></button></div></header>
 <main id="main">
-<section class="hero dark phero" id="top">
-  <div class="wrap">
-    <div>
-      <p class="cat">법인 창업 · 온라인 법인설립 · 배워서 내 손으로</p>
-      <h1>복잡한 법인설립,<br>폰에서 셀프로.</h1>
-      <p class="lede"><strong>서식(정관·의사록)은 내 AI가</strong>, 복잡한 정부 전산은 <strong>음성으로 길안내</strong>,<br>누르기·납입·서명·제출은 <strong>본인 손가락</strong>. 내 정보는 <strong>내 폰에만</strong>. <em>(배워서 내 손으로 · 대행 아님)</em></p>
-      <div class="btns"><a class="btn p" href="#how">작동 방식</a><a class="btn s" href="https://dimas-40.github.io/lfai-as/">모듈 스토어</a></div>
-    </div>
-    <figure class="stage" aria-label="작동 시연 (준비 중)">
-      <div class="phone"><span class="glow"></span>
-        <div class="ph-ph"><b>법인설립 내비게이터</b>시연 준비 중<br><span style="font-size:12px;color:#6c8479">startbiz 포털 사실 확인 →<br>공식 서식 대조 → 실기기 완주</span></div>
-      </div>
-      <figcaption class="stagecap"><span class="lv"><i></i>DRAFT</span> 작동 모듈 준비 중</figcaption>
-    </figure>
-  </div>
-</section>
+<section class="hero"><div class="hero-grid wrap">
+<div class="lead">
+<div class="eyebrow">법인 설립 길안내</div>
+<h1>내 회사의<br><em>첫 설계도.</em></h1>
+<p>작은 출판사를 세우며 법인 설립을 연습하세요.<br>상호를 정하고 서류를 대조하는 일부터 시작합니다.</p>
+<div class="actions"><a href="#practice" class="primary">설립 연습 시작 <i>↓</i></a><a href="#how">작동 방식 <i>↘</i></a></div>
+<div id="guidePlace"></div>
+</div>
+<div class="exhibit">
+<div class="rig">
+<div class="plans" aria-hidden="true"><span></span></div>
+<div id="model" role="group" tabindex="0" aria-label="여울출판의 3층 사옥 모형. 좌우로 끌거나 방향키로 회전, 원하는 층을 누르거나 숫자 1~3으로 선택.">
+<img class="proof" src="assets/startbiz/house.webp" alt="" width="1100" height="940" fetchpriority="high">
+</div>
+<div id="spike"></div>
+</div>
+<div class="tools">
+<button id="reset" title="시점 초기화" aria-label="시점 초기화"><svg viewBox="0 0 24 24"><path d="M3 4v6h6M3.5 10A8.5 8.5 0 1 1 6 19"/></svg></button>
+<button id="expand" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></svg><span>층별로 펼치기</span></button>
+<button id="motion" title="자동 회전" aria-pressed="false" aria-label="자동 회전 정지"><svg viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></svg></button>
+</div>
+<span id="result" role="status">여울출판 사옥　·　좌우로 돌려 보세요</span>
+</div></div></section>
+<section id="practice" class="wrap section">
+<div class="intro"><div class="kicker">설립 연습</div><h2>여울출판의 첫날</h2>
+<p>한 층에 한 가지씩, 설립자가 확인할 일을 체험합니다. 가상의 자료만 사용하며 실제 신청이나 결제는 이루어지지 않습니다.</p></div>
+<div class="training">
+<div class="rail">
+<nav class="floors" aria-label="연습할 층 선택">
+<button data-floor="0" aria-current="step"><b>1F</b><span>상호 선택<small>서점</small></span><i>→</i></button>
+<button data-floor="1"><b>2F</b><span>서류 대조<small>편집실</small></span><i>→</i></button>
+<button data-floor="2"><b>3F</b><span>본인 확인<small>회의실</small></span><i>→</i></button>
+</nav>
+<div class="status"><span id="progress" role="status">0 / 3 완료</span><button id="clear">처음부터</button></div>
+</div>
+<div><div id="desk"></div>
+<div class="sheet" id="sheet">
+<article id="plan">
+<small>01　 /　 서점</small><h3 tabindex="-1">간판과 같은 이름은?</h3>
+<p>서점에서 쓰는 이름을 정관 초안에 옮기려 합니다. 간판과 한 글자도 다르지 않은 상호를 고르세요.</p>
+<div class="sign"><span>여울출판</span><small>Y E O U L　 P R E S S</small></div>
+<div class="answers"><button data-answer="wrong">여울출판사</button><button data-answer="right">여울출판</button></div></article>
+<article id="papers" hidden>
+<small>02　 /　 편집실</small><h3 tabindex="-1">두 문서의 상호가 같나요?</h3>
+<p>작성한 서류 두 장을 나란히 놓았습니다. 차이가 있다면 원본을 확인할 때까지 진행을 멈추세요.</p>
+<div class="compare"><div><small>정관 초안</small><strong>여울출판</strong></div><div><small>의사록 초안</small><strong>여울출판<em>사</em></strong></div></div>
+<div class="answers"><button data-answer="right">원본 대조 요청</button><button data-answer="wrong">같은 이름으로 확인</button></div></article>
+<article id="review" hidden>
+<small>03　 /　 회의실</small><h3 tabindex="-1">마지막 확인은 누가 할까요?</h3>
+<p>담당자가 원본과 대조해 표기를 맞췄습니다. 이제 안내 도구가 멈추고 설립자에게 차례를 넘깁니다.</p>
+<ul class="checks"><li>자본금 납입 확인</li><li>본인 인증과 전자서명</li><li>최종 내용 검토와 제출</li></ul>
+<div class="answers"><button data-answer="wrong">AI에게 전부 맡기기</button><button data-answer="right">내가 직접 확인</button></div></article>
+<p id="feedback" role="status"></p>
+<button id="next" hidden>다음 층으로 ↑</button>
+</div>
+</div></div>
+<div class="summary" id="summary" hidden>
+<div><div class="kicker">연습 완료</div><h2 tabindex="-1">내 설립 준비 메모</h2><p>연습한 내용을 마크다운으로 복사하거나 파일로 저장하세요. 새로고침하면 연습 기록이 사라집니다.</p></div>
+<div class="memo"><pre><code id="notes"># 여울출판 설립 연습
 
-<section class="facts" aria-label="요약">
-  <div class="wrap">
-    <div><p>서식(정관·의사록)</p><strong>내 AI가 생성</strong></div>
-    <div><p>전산 길찾기</p><strong>AI가 음성 안내</strong></div>
-    <div><p>납입·서명·제출</p><strong>본인 손가락</strong></div>
-    <div><p>내 정보</p><strong>내 폰에만</strong></div>
-  </div>
-</section>
+- [x] 간판에서 확인한 상호는 여울출판
+- [x] 정관과 의사록의 상호가 다르면 원본 대조
+- [x] 납입 확인, 서명과 제출은 본인이 직접 진행
 
-<section class="sec" id="how">
-  <div class="wrap">
-    <div class="head2"><div><p class="label">How it works</p><h2>화면 뺏는 게 아니라,<br>길을 안내하는 내비게이터.</h2></div><p>AI가 "다음은 여기" <strong>음성으로 길안내</strong>하고, <strong>누르는 건 본인 손가락</strong>. (지루한 입력을 자동으로 눌러 주는 옵션도 있으나 <strong>기본 아님</strong>·켜면 고지.) 언제든 멈춤.</p></div>
-    <div class="tiers">
-      <div><p class="dk">AI 비서</p><h3>길을 안내</h3><p>"위쪽 'X'에서 Y 고르세요" 음성으로 어디를·무엇을 짚어 줍니다. 화면은 안 누릅니다(기본).</p></div>
-      <div><p class="dk">본인</p><h3>직접 누른다</h3><p>안내대로 본인 손가락으로 탭. 자본금 납입·전자서명·최종 제출은 당연히 본인.</p></div>
-      <div><p class="dk">못 따라와도</p><h3>기다린다</h3><p>"다시"라고 하면 다시 짚어 줍니다. 언제든 멈춤.</p></div>
-    </div>
-  </div>
-</section>
+다음 할 일
+- [ ] 공식 포털에서 내 상황에 맞는 안내 확인
 
-<section class="sec alt" id="portal">
-  <div class="wrap">
-    <div class="head2"><div><p class="label">포털 사실</p><h2>온라인 법인설립 시스템<br>(startbiz)</h2></div><p>아래는 확인 중인 포털 사실 초안입니다. 공식 원문 대조 전이라 바뀔 수 있습니다.</p></div>
-    <div class="pfacts">
-      <div><p>포털</p><strong>startbiz.go.kr</strong></div>
-      <div><p>성격</p><strong>온라인 법인설립 전산</strong></div>
-      <div><p>인증</p><strong>공동인증서 등 본인 인증</strong></div>
-      <div><p>연계</p><strong>인터넷등기소(iros) 설립등기</strong></div>
-      <div><p>자격사 직역</p><strong>법무사·변호사 (대행 아님)</strong></div>
-      <div><p>상태</p><strong>포털 사실 확인 전(⬜)</strong></div>
-    </div>
-    <p class="pair"><b>대행 아닌 셀프 안내 도구.</b> startbiz는 <b>정부가 만든 공식 통합 통로</b>(등기~사업자~4대보험) — 우리는 그 길을 <b>안내</b>할 뿐 대신 조작하지 않습니다. 서식은 내 AI, 납입·서명·제출은 본인 — 법률 자문 아님. 공식 절차·수수료·요건은 startbiz.go.kr 공식 안내.</p>
-  </div>
+https://www.startbiz.go.kr/index.do
+이 메모는 가상 연습 기록입니다.</code></pre>
+<div class="answers"><button id="copy">메모 복사</button><button id="save">파일 저장 ↓</button></div><p id="saved" role="status"></p></div>
+</div></section>
+<section id="how" class="chapter wrap">
+<div><div class="kicker">작동 방식</div><h2>안내는 목소리로,<br>결정은 내 손으로.</h2><p>실제 포털과 연결하는 모듈은 준비 중입니다. 공식 서식 대조와 실기기 검증을 마친 뒤 제공할 기능을 소개합니다.</p></div>
+<dl class="principles"><div><dt>서류를 준비할 때</dt><dd>내 AI가 정관과 의사록 초안 정리를 돕습니다. 문서를 공유하기 전에 선택한 AI의 데이터 처리 설정을 확인하세요.</dd></div>
+<div><dt>포털을 따라갈 때</dt><dd>다음에 볼 항목을 음성으로 알려 주고, 사용자가 직접 누를 때까지 기다립니다. 화면이 다르면 멈추고 다시 확인합니다.</dd></div>
+<div><dt>제출을 앞두고</dt><dd>납입과 인증, 서명, 제출은 본인이 직접 진행합니다. LFAI는 법인 설립 대행이나 법률 자문을 제공하지 않습니다.</dd></div></dl>
 </section>
-
-<section class="close">
-  <div class="wrap">
-    <div><h2>내 폰에서, 셀프로.</h2><p>에이전트를 한 줄로 깔고, 공개되면 법인설립 모듈을 더합니다.</p></div>
-    <div class="btns"><a class="btn p" href="https://dtslib1979.github.io/termux-bridge/" target="_blank" rel="noopener">에이전트 설치</a><a class="btn s" href="https://dimas-40.github.io/lfai-as/">다른 모듈 보기</a></div>
-  </div>
-</section>
+<section id="portal" class="chapter wrap">
+<div><div class="kicker">공식 포털과 관련 도구</div><h2>실제 설립을 준비한다면</h2><p>신청 방법과 필요한 서류, 수수료는 공식 포털에서 최신 안내를 확인하세요.</p>
+<div class="more"><a href="https://www.startbiz.go.kr/contents/intr/startBizAtpn.do" target="_blank" rel="noopener noreferrer">설립 유의사항 ↗</a><a href="https://www.startbiz.go.kr/contents/experience/experience.do" target="_blank" rel="noopener noreferrer">공식 체험 안내 ↗</a></div></div>
+<nav class="resources" aria-label="관련 사이트">
+<a href="https://www.startbiz.go.kr/index.do" target="_blank" rel="noopener noreferrer">온라인 법인설립시스템 <small>공식 포털</small><i>↗</i></a>
+<a href="../lfai-registry/">법인 등기 연습 <small>LFAI Registry</small><i>↗</i></a>
+<a href="https://dtslib1979.github.io/termux-bridge/">에이전트 설치 안내 <small>Termux</small><i>↗</i></a>
+<a href="../lfai-as/store.html">업무 모듈 카탈로그 <small>LFAI AS</small><i>↗</i></a>
+</nav></section>
 </main>
-<footer class="foot term">
-  <div class="wrap">
-    <div class="tw">
-      <div class="tbar"><i></i><i></i><i></i><span>LFAI — zsh</span></div>
-      <div class="tbody">
-        <p class="pr"><b>~/LFAI</b> <em>$</em> tree -L 1</p>
-        <p class="root">LFAI/ <span># 같은 엔진, 모듈들</span></p>
-        <details open><summary><span class="br">├──</span> lineup/</summary><ul>
-          <li><span class="br">│   ├──</span> <a href="https://dimas-40.github.io/lfai/">LFAI</a> <span># AI 에이전틱 SI</span></li>
-          <li><span class="br">│   ├──</span> <a href="https://dimas-40.github.io/lfai-as/">as</a> <span># 에이전트 모듈 스토어</span></li>
-          <li><span class="br">│   │   ├──</span> <a href="https://dimas-40.github.io/lfai-registry/">registry</a> <span># 등기 (부동산·법인)</span></li>
-          <li><span class="br">│   │   └──</span> <a href="https://dimas-40.github.io/lfai-startbiz/">startbiz</a> <span># 법인설립 (준비 중)</span></li>
-          <li><span class="br">│   └──</span> <a href="https://dimas-40.github.io/lfai-smos/">smos</a> <span># 턴키 운영 디바이스</span></li></ul></details>
-        <details><summary><span class="br">└──</span> legal/</summary><ul>
-          <li><span class="br">    ├──</span> <a href="https://dimas-40.github.io/lfai/privacy/">privacy</a> <span># 개인정보처리방침</span></li>
-          <li><span class="br">    └──</span> <a href="https://dimas-40.github.io/lfai/terms/">terms</a> <span># 이용약관</span></li></ul></details>
-        <p class="pr last"><b>~/LFAI/as/startbiz</b> <em>$</em> <span class="cur" aria-hidden="true"></span></p>
-      </div>
-    </div>
-    <p class="copy">© 2026 LFAI · 법인설립 · <span class="slg" lang="en">Life First, AI Second</span> · 대행 아닌 셀프 전산 보조 도구 · 법률 자문 아님 · 준비 중(draft)</p>
-  </div>
-</footer>
-<div class="stick" id="stick"><a class="btn p" href="#how">작동 방식</a><a class="btn s" href="https://dtslib1979.github.io/termux-bridge/" target="_blank" rel="noopener">에이전트 설치</a></div>
-<script src="assets/cw.js?v=2" defer></script>
-<script src="lfai-icons/lfai-head.js?v=1" defer></script>
-<!-- hero-wgl -->
-<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
-<script type="module">
-import { mount } from "./assets/hero-wgl.js?v=1";
-mount({
-  host: ".hero", hide: [".hero .hbg video", ".hero .hbg img"],
-  css: ".hero .hbg.hwgl-on{background:none!important}.hero.phero{position:relative;isolation:isolate}.hero>.hwgl-c{z-index:-1}",
-  palette: { bg: "#061a13", a: "#4ff0a8", b: "#2fbf86", hi: "#c8ffe6", dim: "#0f3a2a" },
-  fog: 0.028, bloom: { strength: 0.9, radius: 0.45, threshold: 0.25 },
-  layers: {
-    docs: { type: "docs", n: 14, pos: [0, 0.3, 0] },
-    steps: { type: "graph", arc: 1.0, iconSize: 0.7, nodes: [
-      { p: [-6, 1.4, -2], c: "#c8ffe6", r: 0.22, icon: "doc" },
-      { p: [-2, 2.8, -3], c: "#4ff0a8", r: 0.22, icon: "mic" },
-      { p: [2, 1.4, -3], c: "#c8ffe6", r: 0.22, icon: "shield" },
-      { p: [6, 2.8, -2], c: "#4ff0a8", r: 0.26, icon: "stamp" } ], edges: [[0, 1], [1, 2], [2, 3]] },
-    dust: { type: "dust", n: 220 }, grid: { type: "grid", opacity: 0.22 }
-  },
-  scenes: [
-    { show: { docs: 1, dust: 1, grid: 1 }, cam: { pos: [3, 5, 9], tgt: [-3, 0.8, 0] } },
-    { show: { steps: 1, docs: 0.3, dust: 1, grid: 1 }, cam: { pos: [1, 3.6, 14], tgt: [-4, 2, -2] } }
-  ], tour: 8, tourIdle: 0
-});
-</script>
-<!-- /hero-wgl -->
-</body>
-</html>
+<aside id="guide" aria-label="디지털 배우의 업무 안내">
+<div id="mount"><div id="artist">
+<img src="assets/startbiz/portrait.webp" width="340" height="400" alt="">
+<button id="turnHost" aria-label="디지털 배우. 탭하면 안내 듣기, 드래그로 회전, 두 손가락으로 확대, 두 번 탭하면 초기화" title="탭 · 음성 안내 / 좌우 · 회전 / 두 손가락 · 확대"></button>
+</div></div>
+<div id="guideBar">
+<div id="buttons"><button id="listen" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M2 10v4m5-9v14m5-17v20m5-16v12m5-8v4"/></svg><span>안내 듣기</span></button>
+<button id="dance" aria-label="배우의 춤 보기"><svg viewBox="0 0 24 24"><path d="M9 18V5l12-3v13M9 9l12-3"/><ellipse cx="5.5" cy="18" rx="3.5" ry="2.7"/><ellipse cx="17.5" cy="15" rx="3.5" ry="2.7"/></svg>춤</button>
+<button id="fold" aria-label="배우 숨기기" title="배우 숨기기">×</button></div>
+<p id="spoken" role="status" hidden></p>
+</div>
+</aside>
+<button id="bringBack" hidden>배우 보기</button>
+
+
+
+<footer><div class="wrap"><div><b>엘에프에이아이 주식회사</b><a href="mailto:dimas@dtslib.com">dimas@dtslib.com</a></div>
+<nav aria-label="하단 메뉴"><a href="../lfai/">LFAI</a><a href="../lfai-as/">모듈 스토어</a><a href="../lfai-smos/">SMOS</a><a href="../lfai/privacy/">개인정보처리방침</a><a href="../lfai/terms/">이용약관</a></nav></div></footer>
+<dialog id="install" aria-labelledby="howto"><form method="dialog"><button aria-label="닫기">×</button></form><img src="lfai-icons/icon-192.png?v=lfai29" width="58" height="58" alt=""><h2 id="howto">홈 화면에 추가</h2><p><b>안드로이드 Chrome</b><br>오른쪽 위 ⋮ 메뉴에서 ‘홈 화면에 추가’를 선택한 뒤 ‘바로가기 만들기’를 누르세요.</p><p><b>iPhone Safari</b><br>공유 메뉴에서 ‘홈 화면에 추가’를 선택하세요.</p><p>이전 아이콘이 남아 있다면 기존 바로가기를 지우고 이 페이지에서 다시 추가하세요.</p></dialog>
+</body></html>
